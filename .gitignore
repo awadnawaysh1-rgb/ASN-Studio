@@ -1,0 +1,10 @@
+.env*
+*secret*.json
+*token*.json
+*.pem
+*.key
+__pycache__/
+*.blend[0-9]*
+**/render/
+**/preview/
+*.zip
